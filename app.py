@@ -19,6 +19,48 @@ with st.sidebar:
         st.write("USN: 1SV24AI015")
         st.write("Department: AI & ML")
         st.write("CGPA: 8.1")
+      
+    st.title("Welcome to My Profile! 👋")
+    st.subheader("Hello, I'm Fiza!")
+
+    st.write("""
+    Welcome to my personal profile.
+
+    I am a passionate and enthusiastic engineering student
+    currently pursuing my B.E. in Artificial Intelligence
+    and Machine Learning.
+
+    I am interested in exploring Artificial Intelligence,
+    Machine Learning, Generative AI and Agentic AI.
+    I enjoy learning new technologies, building hands-on
+    projects and improving my knowledge and skills.
+
+    I believe in continuous learning and growing through
+    practical experience.
+    """)
+
+    st.divider()
+
+    st.subheader("🎓 Academic Details")
+    st.write("**Name:** Fiza")
+    st.write("**USN:** Your USN")
+    st.write("**Department:** Artificial Intelligence & Machine Learning")
+    st.write("**College:** Shridevi Institute of Engineering")
+    st.write("**Year:** 3rd Year")
+    st.write("**CGPA:** Your CGPA")
+
+    st.divider()
+
+    st.subheader("💡 Interests")
+    st.write("""
+    - Generative AI
+    - Agentic AI
+    - Deep Learning
+    - Artificial Intelligence
+    - Continuous Learning
+    """)
+
+    st.success("Thank you for visiting my profile! 😊")
 role = st.selectbox("Job role", ["Python Developer", "ML Developer", "Data Analyst", "Software Engineer", "Network Engineer"])
 difficulty = st.selectbox("Difficulty",["Beginner", "Intermediate", "Advanced"])
 mymodel = st.selectbox("Model", ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"])
