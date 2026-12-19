@@ -43,11 +43,11 @@ with st.sidebar:
 
     st.subheader("🎓 Academic Details")
     st.write("**Name:** Fiza")
-    st.write("**USN:** Your USN")
+    st.write("**USN:** 1SV24AI015")
     st.write("**Department:** Artificial Intelligence & Machine Learning")
     st.write("**College:** Shridevi Institute of Engineering")
     st.write("**Year:** 3rd Year")
-    st.write("**CGPA:** Your CGPA")
+    st.write("**CGPA:** 8.1")
 
     st.divider()
 
@@ -60,7 +60,7 @@ with st.sidebar:
     - Continuous Learning
     """)
 
-    st.success("Thank you for visiting my profile! 😊")
+    st.success("Thank you!😊")
 role = st.selectbox("Job role", ["Python Developer", "ML Developer", "Data Analyst", "Software Engineer", "Network Engineer"])
 difficulty = st.selectbox("Difficulty",["Beginner", "Intermediate", "Advanced"])
 mymodel = st.selectbox("Model", ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"])
